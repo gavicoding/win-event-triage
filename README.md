@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/cover.png" alt="win-event-triage · Verde Terminal cover" width="100%" />
+</p>
+
 # win-event-triage
 
 [Português](README.pt-BR.md) | **English**
